@@ -12,7 +12,7 @@ Before installing GhostRunner you need to make sure that the following on your s
 		<td><a href="http://www.microsoft.com/en-ca/server-cloud/products/sql-server-editions/sql-server-express.aspx" target="_blank">Get it here</a></td>
 	</tr>
 </table>
-<br/>
+
 <table>
 	<tr>
 		<td style="width:100px;"><b>node.js</b></td>
@@ -23,6 +23,7 @@ Before installing GhostRunner you need to make sure that the following on your s
 		<td><a href="http://phantomjs.org/" target="_blank">Available here</a>.<br/>Unpack into "C:\Program Files (x86)\phantomjs".</td>
 	<tr>
 </table>
+
 ## Current Release
 <b>Windows 64-bit</b></div>
 <br/>
