@@ -10,7 +10,7 @@ Should the location of the database connected to the GhostRunner service need to
 
 #### Changing the processing location
 
-GhostRunner needs a place to process the tasks that are being run. This needs to be a place that the service can reach and needs to be set the correct user privileges. By default this will be set to "C:\Program Files\Deckard Designs\GhostRunner\Processing\" but should you wish to alter that the change "ProcessingLocation" in GhostRunner.Server.exe.config.
+GhostRunner needs a place to process the tasks that are being run. This needs to be a place that the service can reach and needs granting sufficient access. By default this will be set to "C:\Program Files\Deckard Designs\GhostRunner\Processing\" but should you wish to alter that the change "ProcessingLocation" in GhostRunner.Server.exe.config.
 
 #### Changing node.js location
 
