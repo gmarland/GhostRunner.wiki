@@ -4,8 +4,4 @@ Generally, after installation, the GhostRunner web app will be installed to  "C:
 
 ### Database connection string
 
-Should the location of the database connected to the GhostRunner web app need to be changed then the can be done by modifying the following in web.config
-
-<setting name="DatabaseConnectionString" serializeAs="String">
-   <value>Data Source=(local)\SQLEXPRESS;Initial Catalog=GhostRunner;Persist Security Info=True;User ID=sa;Password=ServerPassword</value>
-</setting>
+Should the location of the database connected to the GhostRunner web app need to be changed then the can be done by modifying the DatabaseConnectionString setting in the web.config.
