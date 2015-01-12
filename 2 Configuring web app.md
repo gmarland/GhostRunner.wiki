@@ -8,6 +8,6 @@ Should the location of the database connected to the GhostRunner web app need to
 
 #### Disabling account creation
 
-After all the required users have been entered into GhostRunner the "CREATE AN ACCOUNT" button can be disabled. This will stop any new users from being created and stop any unwanted access to your scripts.
+After all the required users have been entered into GhostRunner the "CREATE AN ACCOUNT" button can be disabled. This will stop new users from being created and stop any unwanted access to your scripts.
 
 Disabling the create users button can be done by changing the AllowAccountCreate setting of the web.config to false.
