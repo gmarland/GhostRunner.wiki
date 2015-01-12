@@ -8,6 +8,10 @@ Generally, after installation, the GhostRunner service will be installed to "C:\
 
 GhostRunner needs a place to process the tasks that are being run. This needs to be a place which the service can reach and needs to be set the correct user privileges. By default this will be set to "C:\Program Files\Deckard Designs\GhostRunner\Processing\" but should you wish to alter that the change "ProcessingLocation" in GhostRunner.Server.exe.config.
 
+#### Database connection string
+
+Should the location of the database connected to the GhostRunner service need to be changed then the can be done by modifying the DatabaseConnectionString setting in GhostRunner.Server.exe.config.
+
 #### Changing node.js location
 
 GhostRunner runs all its tasks through a node.js environment and so it's important that this is correctly set. After you have installed node.js and GhostRunner make sure that the setting NodeLocation in GhostRunner.Server.exe.config points to the correct location.
