@@ -6,7 +6,7 @@ Generally, after installation, the GhostRunner service will be installed to "C:\
 
 #### Database connection string
 
-Should the location of the database connected to the GhostRunner service need to be changed then the can be done by modifying the DatabaseConnectionString setting in GhostRunner.Server.exe.config.
+Should the location of the database connected to the GhostRunner service need to be changed then this can be done by modifying the DatabaseConnectionString setting in GhostRunner.Server.exe.config.
 
 #### Changing the processing location
 
