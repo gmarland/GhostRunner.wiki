@@ -7,3 +7,9 @@ Generally, after installation, the GhostRunner service will be installed to "C:\
 #### Changing node.js location
 
 GhostRunner runs all its tasks through a node.js environment and so it's important that this is correctly set. After you have installed node.js and GhostRunner make sure that the setting NodeLocation in GhostRunner.Server.exe.config points to the correct location.
+
+#### Changing PhantomJS location
+
+GhostRunner can run PhantomJS scripts but needs to be correctly configured to do so. PhantomJS does not come with an installer and instead can be unzipped to the correct location. It is recommended that PhantomJS is put in "C:\Program Files (x86)\phantomjs" and so the service is configured for that.
+
+If you want to change the location where PhantomJS is installed the change the PhantomJSLocation setting in GhostRunner.Server.exe.config.
