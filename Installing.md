@@ -23,6 +23,7 @@ Before installing GhostRunner you need to make sure that the following on your s
 		<td><a href="http://phantomjs.org/" target="_blank">Available here</a>.<br/>Unpack into "C:\Program Files (x86)\phantomjs".</td>
 	<tr>
 </table>
+## Current Release
 <b>Windows 64-bit</b></div>
 <br/>
 <table cellspacing="2">
