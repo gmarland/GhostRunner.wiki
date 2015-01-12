@@ -14,7 +14,7 @@ GhostRunner needs a place to process the tasks that are being run. This needs to
 
 #### Changing node.js location
 
-GhostRunner runs all its tasks through a node.js environment and so it's important that this is correctly set. After you have installed node.js and GhostRunner make sure that the setting NodeLocation in GhostRunner.Server.exe.config points to the correct location.
+GhostRunner runs all its tasks through a node.js environment and so it's important that it's correctly set. After you have installed node.js and GhostRunner make sure that the NodeLocation setting in GhostRunner.Server.exe.config points to the correct location.
 
 #### Changing PhantomJS location
 
