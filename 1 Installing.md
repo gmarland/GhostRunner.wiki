@@ -19,6 +19,10 @@ Before installing GhostRunner you need to make sure that the following on your s
 		<td><a href="http://nodejs.org/" target="_blank">Available here</a></td>
 	<tr>
 	<tr>
+		<td style="width:100px;"><b>Git</b></td>
+		<td><a href="http://git-scm.com/" target="_blank">Available here</a></td>
+	<tr>
+	<tr>
 		<td style="width:100px;"><b>PhantomJS</b></td>
 		<td><a href="http://phantomjs.org/" target="_blank">Available here</a>.<br/>Unpack into "C:\Program Files (x86)\phantomjs".</td>
 	<tr>
