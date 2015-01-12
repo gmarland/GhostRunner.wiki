@@ -4,7 +4,7 @@ A service called GhostRunner will be running after installation. This should alw
 
 Generally, after installation, the GhostRunner service will be installed to "C:\Program Files\Deckard Designs\GhostRunner\". All available configuration can be done through GhostRunner.Server.exe.config file located in the root of this folder.
 
-#### Changing Processing location
+#### Changing the processing location
 
 GhostRunner needs a place to process the tasks that are being run. This needs to be a place which the service can reach and needs to be set the correct user privileges. By default this will be set to "C:\Program Files\Deckard Designs\GhostRunner\Processing\" but should you wish to alter that the change "ProcessingLocation" in GhostRunner.Server.exe.config.
 
