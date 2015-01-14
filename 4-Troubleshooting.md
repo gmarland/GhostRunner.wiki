@@ -12,4 +12,4 @@ To do this open management studio and on the server select "Properties -> Securi
 
 GhostRunner processes tasks in a folder on the server. This might not have been set up correctly during the installation process or security permissions might not have been assigned.
 
-To check, open the web.config for the GhostRunner service usually installed to "C:\Program Files\Deckard Designs\GhostRunner\web.config". Check that a folder exists on the server in the location specified in the "ProcessingLocation". If the folder does exist make sure that the service is both able to read and write to it (I'm lazy so I just give full control to everyone).
+To check, open the web.config for the GhostRunner service usually installed to "C:\Program Files\Deckard Designs\GhostRunner\web.config". Check that a folder exists on the server at the location specified in the "ProcessingLocation" setting. If the folder does exist make sure that the service is both able to read and write to it (I'm lazy so I just give full control to everyone).
