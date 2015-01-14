@@ -7,6 +7,7 @@ To do this open management studio and on the server select "Properties -> Securi
 ![](http://i57.tinypic.com/v8ld2q.png)
 
 
+
 #### Unable to process tasks after installation
 
 GhostRunner processes tasks in a folder on the server. This might not have been set up correctly during the installation process or security permissions might not have been assigned to the folder.
