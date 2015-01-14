@@ -28,6 +28,8 @@ Before installing GhostRunner you need to make sure that the following on your s
 	<tr>
 </table>
 
+Although not required, several grunt packages require Java so it's worth installing from <a href="https://java.com/en/download/">here</a> (requires a reboot)
+
 ## Current Release
 <b>Windows 64-bit</b></div>
 <br/>
