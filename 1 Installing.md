@@ -36,7 +36,7 @@ Before installing GhostRunner you need to make sure that the following on your s
 	<th>Date</th>
 	<th>Highlights</th>
 	<tr>
-		<td><a href="https://sourceforge.net/projects/ghostrunner/files" target="_blank">1.0.0</a></td>
+		<td><a href="http://sourceforge.net/projects/ghostrunner/files/ghostrunner-1.0.1.zip/download" target="_blank">1.0.1</a></td>
 		<td>13th Jan 2015</td>
 		<td>The first version of GhostRunner. Allows sequences and scripts to be ran manually, be scheduled, or started via a POST request.</td>
 	</tr>
