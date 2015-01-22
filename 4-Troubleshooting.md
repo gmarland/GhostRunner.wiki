@@ -11,4 +11,6 @@ The GhostRunner service installs by default as a local service account. This oft
 GhostRunner processes tasks in a folder on the server. This might not have been set up correctly during the installation process or security permissions might not have been assigned.
 
 
-To check, open the web.config for the GhostRunner service usually installed to "C:\Program Files\Deckard Designs\GhostRunner\web.config". Check that a folder exists on the server at the location specified in the "ProcessingLocation" setting. If the folder does exist, make sure that the service has permission to both able to read and write (I'm lazy so I just set security on that folder to Full Control to Everyone).
+To check, open the web.config for the GhostRunner service usually installed to "C:\Program Files\Deckard Designs\GhostRunner\GhostRunner.Server.exe.config". Check that a folder exists on the server at the location specified in both the "ProcessingLocation" and "PackageCacheLocation" setting.
+ 
+If the folder does exist, make sure that the service has permission to both able to read and write (I'm lazy so I just set security on that folder to Full Control to Everyone).
