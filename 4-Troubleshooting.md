@@ -1,11 +1,13 @@
 #### Running scripts fails with Error: ENOENT, stat 'C:\Users\[Username]\AppData\Roaming\npm'
 
-Windows often fails to create an npm directory when installing node. In order to fix this go to the path 'C:\Users\[Username]\AppData\Roaming' and create a directory called 'npm'
+Windows often fails to create an npm directory when installing node. To fix this go to the path 'C:\Users\[Username]\AppData\Roaming' and create a directory called 'npm'
+
 
 
 #### Tasks keep failing because node packages won't install
 
 The GhostRunner service installs by default as a local service account. This often doesn't have the permissions to do package installs. Change the GhostRunner service to run as a custom user who has administrator privileges. This can be done by navigating to Control Panel -> Administrative Tools-> Services -> GhostRunner -> Properties -> Log On
+
 
 
 #### Unable to process tasks after installation
