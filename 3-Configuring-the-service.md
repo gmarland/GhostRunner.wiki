@@ -14,6 +14,12 @@ GhostRunner needs a place to process the tasks that are being run. This needs to
 
 Bear in mind that the path sizes in the node package list can grow very large and windows has an upper limit to characters in a directory. Keeping this location close to the root is advised.
 
+#### Changing the cache location
+
+GhostRunner needs a place to store the packages that are cached by tasks that are ran. This needs to be a place that the service can reach and needs granting sufficient access. By default this will be set to "C:\GR-PackageCache\" but if this needs changing then modify the PackageCacheLocation setting in GhostRunner.Server.exe.config.
+
+Bear in mind that the path sizes in the node package list can grow very large and windows has an upper limit to characters in a directory. Keeping this location close to the root is advised.
+
 #### Changing node.js location
 
 GhostRunner runs all its tasks through a node.js environment and so it's important that it's correctly set. After you have installed node.js and GhostRunner make sure that the NodeLocation setting in GhostRunner.Server.exe.config points to the correct location.
